@@ -1,4 +1,4 @@
-// The entries of the handbook's Notable Projects document (career/build.mjs, notableData):
+// The entries of the Notable Projects document, which synergy-ops builds from career.json:
 // every client, then every product. titleCase and bulletText copy the handbook's
 // career/lib.mjs and career/build.mjs so the titles and bullets read the same here.
 
