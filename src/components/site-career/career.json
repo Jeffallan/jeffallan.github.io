@@ -5,14 +5,19 @@
     "title": "Full-Stack Engineer | Security Engineer",
     "url": "https://jeffallan.github.io/",
     "github": "https://github.com/Jeffallan",
+    "resume_variants": {
+      "venture": {
+        "title": "Security Engineer | Technical Due Diligence"
+      }
+    },
     "bios": {
       "one_liner": "Principal Consultant at Synergetic Solutions. We build and stress test systems composed of people, processes, and technology resulting in fewer sales objections.",
       "short": "Jeff Smolinski is Principal Consultant at Synergetic Solutions, where he builds and secures software and data systems for organizations that handle sensitive data. He led an employee benefit plan audit platform from MVP to $1M ARR in its first year, with a SOC 2 program certified in four months, and has helped clients win five Nebraska Innovation Grants totaling more than $375,000. A security researcher with two disclosed CVEs and peer-reviewed research, he holds an MS in Cybersecurity from the University of Nebraska Omaha. His open-source projects have passed 500,000 installs and downloads.",
       "long": [
         "Jeff Smolinski is Principal Consultant at Synergetic Solutions, where he builds and secures software and data systems for organizations that handle sensitive data. He holds an MS in Cybersecurity (Cyber Operations) from the University of Nebraska Omaha.",
         "As a security researcher, Jeff found and disclosed two cross-site scripting vulnerabilities in the Unicorn framework for Django (CVE-2021-42053 and CVE-2021-42134), which affected 249 repositories. He co-authored peer-reviewed research on LLVM fingerprinting, presented at the International Conference on Cyber Warfare and Security in 2022, and designed a secure audio DRM module for MITRE's 2020 Embedded Capture the Flag.",
-        "In client work, he led an employee benefit plan audit platform from MVP to $1M ARR in its first year, building a SOC 2 program that reached certification in four months and sitting on its governance committee. He served as CTO and board member of a scheduling platform, built data pipelines and a public hospital directory for a hospital capacity planning company, and has helped clients win five Nebraska Innovation Grants totaling more than $375,000.",
-        "At Synergetic he built the Trust Center Directory, which tracks the public compliance footprint of 9,300+ organizations, and a weekly agentic pipeline that turns real security incidents into tabletop exercises. His open-source work, including claude-skills, a library of 67 Agent Skills for Claude, has passed 500,000 installs and downloads.",
+        "In client work, he led an employee benefit plan audit platform from MVP to $1M ARR in its first year, building a SOC 2 program that achieved attestation in four months and sitting on its governance committee. He served as CTO and board member of a scheduling platform, built data pipelines and a public hospital directory for a hospital capacity planning company, and has helped clients win five Nebraska Innovation Grants totaling more than $375,000.",
+        "At Synergetic he built the Trust Center Directory, which tracks the public compliance footprint of 9,700+ organizations, and a weekly agentic pipeline that turns real security incidents into tabletop exercises. His open-source work, including claude-skills, a library of 72 Agent Skills for Claude, has passed 500,000 installs and downloads.",
         "His core competencies are application security, threat modeling, secure code review, reverse engineering, GRC programs (SOC 2, HIPAA, FERPA), data engineering and agentic software delivery."
       ]
     },
@@ -163,13 +168,13 @@
       {
         "name": "claude-skills",
         "url": "https://github.com/Jeffallan/claude-skills",
-        "count": "441K+ installs",
-        "text": "67 specialized skills for full-stack developers."
+        "count": "479K+ installs",
+        "text": "72 specialized skills for full-stack developers."
       },
       {
         "name": "writing-with-agents",
         "url": "https://github.com/Jeffallan/writing-with-agents",
-        "count": "177 installs",
+        "count": "205 installs",
         "text": "A Claude Code plugin for writing with AI, built on Betty Flowers' Madman-Architect-Carpenter-Judge method."
       },
       {
@@ -244,7 +249,7 @@
     ],
     "statements": [
       {
-        "text": "Implementing a security compliance program that achieved SOC 2 certification in 4 months"
+        "text": "Implementing a security compliance program that achieved SOC 2 attestation in 4 months"
       },
       {
         "text": "Architecting and maintaining large-scale datasets supporting multi-million dollar business decisions"
@@ -274,7 +279,7 @@
         "text": "Shipping multiple mobile applications from concept to app store deployment within 4 months"
       },
       {
-        "text": "Building and publishing a compliance-signal directory covering 9,300+ organizations"
+        "text": "Building and publishing a compliance-signal directory covering 9,700+ organizations"
       },
       {
         "text": "Publishing a library of incident response and disaster recovery tabletop scenarios drawn from current incidents"
@@ -327,7 +332,15 @@
         6,
         7,
         3
-      ]
+      ],
+      "resume_variants": {
+        "venture": [
+          5,
+          6,
+          2,
+          7
+        ]
+      }
     },
     {
       "id": "client-2",
@@ -374,7 +387,14 @@
         6,
         1,
         3
-      ]
+      ],
+      "resume_variants": {
+        "venture": [
+          0,
+          5,
+          6
+        ]
+      }
     },
     {
       "id": "client-3",
@@ -417,7 +437,13 @@
         0,
         1,
         6
-      ]
+      ],
+      "resume_variants": {
+        "venture": [
+          0,
+          3
+        ]
+      }
     },
     {
       "id": "client-4",
@@ -448,7 +474,13 @@
         0,
         1,
         2
-      ]
+      ],
+      "resume_variants": {
+        "venture": [
+          0,
+          2
+        ]
+      }
     },
     {
       "id": "client-5",
@@ -483,7 +515,13 @@
         0,
         1,
         4
-      ]
+      ],
+      "resume_variants": {
+        "venture": [
+          0,
+          1
+        ]
+      }
     }
   ],
   "products": [
@@ -507,7 +545,7 @@
       "description": "A public directory of organizations with a public compliance footprint.",
       "bullets": [
         {
-          "text": "Built and run a public directory of 9,300+ organizations with a public compliance footprint, refreshed monthly."
+          "text": "Built and run a public directory of 9,700+ organizations with a public compliance footprint, refreshed monthly."
         },
         {
           "text": "Designed the data pipeline: Common Crawl via DuckDB, DNS discovery, parsers for four trust-center platforms, Claude-based classification, and Parquet snapshots in GCS and BigQuery."
